@@ -51,6 +51,9 @@ use crate::types::Type;
 ///   dewey_decimal: sqlx::types::Json<HashMap<String, Book>>
 /// }
 /// ```
+/// Note that if using with the query macros (`query!()` _et al._), you must use the type override
+/// syntax to tell the macros you are expecting a [`Json<T>`] column. See the docs for query!() and
+/// query_as!() for details on this syntax.
 #[derive(
     Copy, Clone, Debug, PartialEq, Eq, PartialOrd, Ord, Hash, Default, Serialize, Deserialize,
 )]
